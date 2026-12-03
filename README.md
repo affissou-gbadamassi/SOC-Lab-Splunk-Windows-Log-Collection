@@ -211,6 +211,10 @@ I extended the SOC lab to detect three or more failed Windows logins within a fi
 
 The active Splunk installation for Lab 3 runs on Ubuntu in VMware at `192.168.206.129`, with a forwarding relay at `192.168.56.1:9997`; earlier infrastructure screenshots describe the original VirtualBox SIEM address.
 
+## Lab 4 — Active Directory account lockout verification
+
+I verified that a controlled account lockout on PC01 was recorded by DC01 and forwarded to Splunk. [Read Lab 4 and view the evidence](lab-04-account-lockout-verification/README.md).
+
 ## Project evidence
 
 ### Domain and endpoint configuration

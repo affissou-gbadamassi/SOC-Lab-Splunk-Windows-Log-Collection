@@ -215,6 +215,10 @@ The active Splunk installation for Lab 3 runs on Ubuntu in VMware at `192.168.20
 
 I verified that a controlled account lockout on PC01 was recorded by DC01 and forwarded to Splunk. [Read Lab 4 and view the evidence](lab-04-account-lockout-verification/README.md).
 
+## Lab 5 — Multi-account failed sign-in detection
+
+I validated a Splunk rule for failures against three or more distinct accounts from one source in a five-minute bucket. The synthetic test included repeated failures against one account as a comparison. [View the rule, test cases, and screenshot](lab-05-multi-account-failure-detection/README.md).
+
 ## Project evidence
 
 ### Domain and endpoint configuration

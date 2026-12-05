@@ -221,7 +221,7 @@ I validated a Splunk rule for failures against three or more distinct accounts f
 
 ## Project 2 — Phishing Investigation
 
-I investigated a suspicious rewards email from initial triage through an evidence-based verdict. [View the PHISH-001 write-up, report, and five screenshots](project-02-phishing-investigation/README.md).
+I investigated a suspicious rewards email from initial triage through an evidence-based verdict. [View the PHISH-001 write-up, report, and five screenshots](https://github.com/affissou-gbadamassi/Phishing-Investigation-Lab).
 
 ## Project evidence
 

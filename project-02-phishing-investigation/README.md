@@ -1,4 +1,4 @@
-# Project 2 — Phishing Investigation
+# Project  — Phishing Investigation
 
 **Case PHISH-001 · Verdict: Likely phishing · Confidence: Moderate**
 

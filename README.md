@@ -219,6 +219,10 @@ I verified that a controlled account lockout on PC01 was recorded by DC01 and fo
 
 I validated a Splunk rule for failures against three or more distinct accounts from one source in a five-minute bucket. The synthetic test included repeated failures against one account as a comparison. [View the rule, test cases, and screenshot](lab-05-multi-account-failure-detection/README.md).
 
+## Project 2 — Phishing Investigation
+
+I investigated a suspicious rewards email from initial triage through an evidence-based verdict. [View the PHISH-001 write-up, report, and five screenshots](project-02-phishing-investigation/README.md).
+
 ## Project evidence
 
 ### Domain and endpoint configuration

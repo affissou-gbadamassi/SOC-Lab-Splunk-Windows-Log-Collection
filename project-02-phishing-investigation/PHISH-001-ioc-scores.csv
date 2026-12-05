@@ -1,0 +1,4 @@
+type,indicator,priority_score,reason,enrichment
+URL,hxxps://blog1seguimentmydomaine2bra[.]me/,2,"Same destination behind both email links, including Redeem Now",Historical reputation unverified
+Domain,blog1seguimentmydomaine2bra[.]me,2,"Hostname of the same URL, shared evidence",September 2023 outside the available urlscan window
+Sender IP,137[.]184[.]34[.]4,1,Sender IP recorded in Authentication-Results,"AbuseIPDB 2026-12-05: DigitalOcean AS14061, 0%, 13 reports"
